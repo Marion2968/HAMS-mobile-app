@@ -18,11 +18,11 @@ The **Homework and Assignment Management System (HAMS) Mobile Application** is a
 
 ## 2. Core Objectives & Features
 
-* **Mobile-First Academic Access:** Allow teachers, students, and parents/guardians to view homework, deadlines, and school notices directly from their smartphones.
-* **Role-Based Navigation:** Provide tailored screens and workflows for **Teachers**, **Students**, and **Parents/Guardians**.
-* **Multi-Level School Support:** Support class and subject structures across both **Primary** and **Secondary** school levels.
-* **Assignment & Grading Tracking:** Enable students to view tasks and feedback while instructors monitor coursework status.
-* **Relational Database Integration:** Backed by the normalized MySQL schema (`school_homework_db.sql`) for persistent storage of users, assignments, submissions, grades, and announcements.
+- **Mobile-First Academic Access:** Allow teachers, students, and parents/guardians to view homework, deadlines, and school notices directly from their smartphones.
+- **Role-Based Navigation:** Provide tailored screens and workflows for **Teachers**, **Students**, and **Parents/Guardians**.
+- **Multi-Level School Support:** Support class and subject structures across both **Primary** and **Secondary** school levels.
+- **Assignment & Grading Tracking:** Enable students to view tasks and feedback while instructors monitor coursework status.
+- **Relational Database Integration:** Backed by the normalized MySQL schema (`school_homework_db.sql`) for persistent storage of users, assignments, submissions, grades, and announcements.
 
 ---
 
@@ -57,9 +57,9 @@ The **Homework and Assignment Management System (HAMS) Mobile Application** is a
 ## 4. Installation & Local Execution Guide
 
 ### 4.1 System Prerequisites
-* **Node.js** (v18.0 or later) and **npm** installed on the host machine.
-* **XAMPP** (or an equivalent local MySQL/MariaDB server with phpMyAdmin).
-* **Expo Go** app installed on an Android/iOS device, or an Android Emulator (such as Android Studio / BlueStacks).
+- **Node.js** (v18.0 or later) and **npm** installed on the host machine.
+- **XAMPP** (or an equivalent local MySQL/MariaDB server with phpMyAdmin).
+- **Expo Go** app installed on an Android/iOS device (optional if running in a web browser).
 
 ### 4.2 Database Setup
 1. Open the **XAMPP Control Panel** and start **Apache** and **MySQL**.
@@ -80,12 +80,12 @@ The **Homework and Assignment Management System (HAMS) Mobile Application** is a
    npx expo start
    ```
    *(Alternatively, run `npm start` or `npm.cmd start`.)*
-5. Scan the QR code displayed in the terminal using **Expo Go** on your mobile device (connected to the same Wi-Fi network), or press **`a`** in the terminal to launch it on an Android emulator.
+5. Open the app in your **web browser** by pressing **`w`** in the terminal (or scan the QR code in the terminal using **Expo Go** on a mobile device connected to the same Wi-Fi network).
 
 ---
 
 ## 5. Verification & Quality Assurance
 
-* **Clean Dependency Resolution:** Verified that `npm install` reconstructs `node_modules` cleanly from `package.json` and `package-lock.json`.
-* **Asset & Entry Point Integrity:** Verified that `App.js`, `index.js`, `app.json`, `assets/`, and `src/` bundle cleanly via Expo without missing path errors.
-* **Database Schema Portability:** Verified that `school_homework_db.sql` imports cleanly into MySQL via phpMyAdmin.
+- **Clean Dependency Resolution:** Verified that `npm install` reconstructs `node_modules` cleanly from `package.json` and `package-lock.json`.
+- **Browser & Bundle Execution:** Verified that `npx expo start` and launching in the web browser (`w`) bundle and render `App.js`, `index.js`, `app.json`, `assets/`, and `src/` without missing path errors.
+- **Database Schema Portability:** Verified that `school_homework_db.sql` imports cleanly into MySQL via phpMyAdmin.
